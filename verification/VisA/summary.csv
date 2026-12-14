@@ -1,0 +1,7 @@
+method,auroc_mean,auroc_sd,ap_mean,ap_sd,tpr5_mean,tpr5_sd,fpr90_mean,fpr90_sd
+Legacy v1 (same protocol),84.84,0.48,85.51,0.53,46.53,2.34,37.71,1.49
+Appearance Only,94.35,0.34,95.64,0.20,82.30,1.15,16.19,2.09
+Structure Only,94.59,0.35,96.13,0.22,81.35,1.30,15.92,1.71
+Dual Fusion (no conflict),95.78,0.20,96.80,0.15,85.05,1.18,12.19,1.48
+CORIT-AD Full,95.74,0.19,96.76,0.14,85.18,1.24,12.34,1.43
+"PatchCore (1%, 1024-d)",94.78,0.23,96.14,0.13,83.67,0.45,14.30,1.20

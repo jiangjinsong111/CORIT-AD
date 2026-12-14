@@ -1,0 +1,75 @@
+10:27:47 stage final backbone wide_resnet50_2 seeds [42, 43, 44, 45, 46] units 33 code 02815152ccbc
+10:27:50 backbone_params active=24.86M full=68.88M
+12:31:29 UNIT visa/candle train 900 test 200
+12:33:44 FINAL_DONE wide_resnet50_2 visa/candle 42 111.8s
+12:35:31 FINAL_DONE wide_resnet50_2 visa/candle 43 106.4s
+12:37:18 FINAL_DONE wide_resnet50_2 visa/candle 44 106.8s
+12:39:05 FINAL_DONE wide_resnet50_2 visa/candle 45 107.0s
+12:40:50 FINAL_DONE wide_resnet50_2 visa/candle 46 105.5s
+12:40:51 UNIT visa/capsules train 542 test 160
+12:42:13 FINAL_DONE wide_resnet50_2 visa/capsules 42 66.0s
+12:43:17 FINAL_DONE wide_resnet50_2 visa/capsules 43 63.9s
+12:44:22 FINAL_DONE wide_resnet50_2 visa/capsules 44 64.8s
+12:45:26 FINAL_DONE wide_resnet50_2 visa/capsules 45 64.2s
+12:46:31 FINAL_DONE wide_resnet50_2 visa/capsules 46 64.4s
+12:46:31 UNIT visa/cashew train 450 test 150
+12:47:38 FINAL_DONE wide_resnet50_2 visa/cashew 42 53.6s
+12:48:32 FINAL_DONE wide_resnet50_2 visa/cashew 43 53.4s
+12:49:25 FINAL_DONE wide_resnet50_2 visa/cashew 44 52.8s
+12:50:20 FINAL_DONE wide_resnet50_2 visa/cashew 45 55.1s
+12:51:15 FINAL_DONE wide_resnet50_2 visa/cashew 46 54.5s
+12:51:15 UNIT visa/chewinggum train 453 test 150
+12:52:25 FINAL_DONE wide_resnet50_2 visa/chewinggum 42 56.6s
+12:53:21 FINAL_DONE wide_resnet50_2 visa/chewinggum 43 55.5s
+12:54:16 FINAL_DONE wide_resnet50_2 visa/chewinggum 44 55.1s
+12:55:13 FINAL_DONE wide_resnet50_2 visa/chewinggum 45 56.2s
+12:56:08 FINAL_DONE wide_resnet50_2 visa/chewinggum 46 55.7s
+12:56:09 UNIT visa/fryum train 450 test 150
+12:57:15 FINAL_DONE wide_resnet50_2 visa/fryum 42 53.6s
+12:58:10 FINAL_DONE wide_resnet50_2 visa/fryum 43 55.0s
+12:59:05 FINAL_DONE wide_resnet50_2 visa/fryum 44 54.8s
+13:00:02 FINAL_DONE wide_resnet50_2 visa/fryum 45 56.9s
+13:00:58 FINAL_DONE wide_resnet50_2 visa/fryum 46 55.3s
+13:00:58 UNIT visa/macaroni1 train 900 test 200
+13:03:05 FINAL_DONE wide_resnet50_2 visa/macaroni1 42 107.2s
+13:04:51 FINAL_DONE wide_resnet50_2 visa/macaroni1 43 105.0s
+13:06:35 FINAL_DONE wide_resnet50_2 visa/macaroni1 44 104.6s
+13:08:20 FINAL_DONE wide_resnet50_2 visa/macaroni1 45 104.7s
+13:10:06 FINAL_DONE wide_resnet50_2 visa/macaroni1 46 105.7s
+13:10:07 UNIT visa/macaroni2 train 900 test 200
+13:12:18 FINAL_DONE wide_resnet50_2 visa/macaroni2 42 106.5s
+13:14:03 FINAL_DONE wide_resnet50_2 visa/macaroni2 43 104.0s
+13:15:45 FINAL_DONE wide_resnet50_2 visa/macaroni2 44 102.6s
+13:17:29 FINAL_DONE wide_resnet50_2 visa/macaroni2 45 103.7s
+13:19:12 FINAL_DONE wide_resnet50_2 visa/macaroni2 46 102.4s
+13:19:13 UNIT visa/pcb1 train 904 test 200
+13:21:23 FINAL_DONE wide_resnet50_2 visa/pcb1 42 106.4s
+13:23:08 FINAL_DONE wide_resnet50_2 visa/pcb1 43 105.0s
+13:24:51 FINAL_DONE wide_resnet50_2 visa/pcb1 44 102.9s
+13:26:32 FINAL_DONE wide_resnet50_2 visa/pcb1 45 100.7s
+13:28:13 FINAL_DONE wide_resnet50_2 visa/pcb1 46 101.0s
+13:28:14 UNIT visa/pcb2 train 901 test 200
+13:30:15 FINAL_DONE wide_resnet50_2 visa/pcb2 42 100.9s
+13:31:55 FINAL_DONE wide_resnet50_2 visa/pcb2 43 99.3s
+13:33:34 FINAL_DONE wide_resnet50_2 visa/pcb2 44 99.0s
+13:35:16 FINAL_DONE wide_resnet50_2 visa/pcb2 45 102.1s
+13:36:56 FINAL_DONE wide_resnet50_2 visa/pcb2 46 99.3s
+13:36:57 UNIT visa/pcb3 train 905 test 201
+13:39:10 FINAL_DONE wide_resnet50_2 visa/pcb3 42 106.0s
+13:40:55 FINAL_DONE wide_resnet50_2 visa/pcb3 43 105.3s
+13:42:39 FINAL_DONE wide_resnet50_2 visa/pcb3 44 103.6s
+13:44:18 FINAL_DONE wide_resnet50_2 visa/pcb3 45 99.5s
+13:45:58 FINAL_DONE wide_resnet50_2 visa/pcb3 46 99.0s
+13:45:58 UNIT visa/pcb4 train 904 test 201
+13:48:03 FINAL_DONE wide_resnet50_2 visa/pcb4 42 103.0s
+13:49:44 FINAL_DONE wide_resnet50_2 visa/pcb4 43 100.2s
+13:51:25 FINAL_DONE wide_resnet50_2 visa/pcb4 44 101.5s
+13:53:07 FINAL_DONE wide_resnet50_2 visa/pcb4 45 101.8s
+13:54:48 FINAL_DONE wide_resnet50_2 visa/pcb4 46 101.0s
+13:54:49 UNIT visa/pipe_fryum train 450 test 150
+13:56:06 FINAL_DONE wide_resnet50_2 visa/pipe_fryum 42 60.0s
+13:57:01 FINAL_DONE wide_resnet50_2 visa/pipe_fryum 43 54.6s
+13:57:56 FINAL_DONE wide_resnet50_2 visa/pipe_fryum 44 54.8s
+13:58:52 FINAL_DONE wide_resnet50_2 visa/pipe_fryum 45 55.8s
+13:59:44 FINAL_DONE wide_resnet50_2 visa/pipe_fryum 46 51.9s
+13:59:45 ALL_DONE final wide_resnet50_2

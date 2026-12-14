@@ -7,6 +7,10 @@ Official **core implementation** accompanying the manuscript submitted to *IEEE 
 
 ---
 
+## VisA results and experiment logs
+
+The [VisA verification directory](verification/VisA/) contains the [execution log](verification/VisA/final_wrn50_visa.log), [results by seed](verification/VisA/per_seed.csv), [five-seed summary](verification/VisA/summary.csv) and anonymized test scores. Run `python3 verification/VisA/verify.py` to recompute all four metrics for each of the 12 categories and five seeds using the Python standard library.
+
 ## Release Scope (Peer-Review Core Release)
 
 > **Note:** During peer review, this repository releases the **core algorithmic modules** and frozen configuration of CORIT-AD for transparency and method verification:
