@@ -164,7 +164,7 @@ def compute_conflict_energy(
     s_app_cal: np.ndarray,
     s_str_cal: np.ndarray,
 ) -> np.ndarray:
-    """Multiplicative softplus conflict energy (Eq. 9, Proposition 1 & Theorem 1):
+    """Multiplicative softplus conflict energy (Eq. (10), Proposition 1 & Theorem 1):
 
         E_conf(x) = (1 - exp(-|s_app - s_str|)) * (softplus(s_app) + softplus(s_str))
 
