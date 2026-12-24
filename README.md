@@ -79,8 +79,8 @@ Results are averaged over five seeds for Wide-ResNet-50-2 and ResNet-18 and thre
 | **ResNet-18** | 2.78M (−76.2%) | 7.52 | 59.7 ms | 96.74% / 85.61% | 95.19% / 82.35% | **82.36% / 23.14%** | 67.00% / 15.71% |
 | **MobileNetV3-Large** | **0.79M (−85.5%)** | **2.22** | **35.4 ms (28.3 FPS)** | **98.08% / 90.79%** | **95.28% / 82.89%** | 81.07% / **26.58%** | 58.79% / 7.72% |
 
-- **Low-Altitude A2G Offloading (10 Mbps, $\rho_{\mathrm{rev}}=0.25$):** Online Lyapunov control achieves **0.0%** review-budget violation (vs. +25.9%–+50.8% static thresholding), **71.5%–92.6%** uplink payload savings, and **67.5–137.6 ms** mean end-to-end latency.
-- **Human-in-the-Loop Escalation:** Adding conflict-energy routing boosts system anomaly recall across all four benchmarks by **+1.46 to +15.68 pp** ($p_{\mathrm{hum}}=0.95$) and intercepts up to **77.9%** of edge errors and **92.3%** of edge false alarms at a 20% human-review budget.
+- **Low-Altitude A2G Offloading (10 Mbps, $\rho_{\mathrm{rev}}=0.25$):** Online Lyapunov control achieves **0.0%** review-budget violation, **71.5%–92.6%** uplink payload savings, and **67.5–137.6 ms** mean end-to-end latency. Static thresholding exceeds the 25% review budget by 25.9–50.8 percentage points on AeBAD-S, VisA, and MVTec AD. It stays within budget on InsPLAD.
+- **Human-in-the-Loop Escalation:** Adding conflict-energy routing boosts system anomaly recall across all four benchmarks by **+1.46 to +15.68 pp** ($p_{\mathrm{hum}}=0.95$). With a 20% review budget per category, **Boundary** covers **77.9%** of all edge errors on MVTec AD, and **Boundary + Conflict** covers **92.3%** of edge false positives on InsPLAD.
 
 ---
 
