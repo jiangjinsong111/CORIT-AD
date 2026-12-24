@@ -68,16 +68,18 @@ All experiments in the paper use four publicly available benchmarks (evaluated u
 
 ---
 
-## Summary of Main Verified Results (5 Seeds, SHA256-Frozen Protocol)
+## Summary of Main Verified Results (SHA256-Frozen Protocol)
+
+Results are averaged over five seeds for Wide-ResNet-50-2 and ResNet-18 and three seeds for ResNet-34 and MobileNetV3-Large.
 
 | Truncated Backbone | Active Params | GFLOPs | CPU 4T Latency | MVTec AD (AUROC / TPR@5%) | VisA (AUROC / TPR@5%) | InsPLAD UAV (AUROC / TPR@5%) | AeBAD-S (AUROC / TPR@5%) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Wide-ResNet-50-2** | 24.86M (−63.9%) | 39.76 | 190.9 ms | 98.24% / 90.61% | **95.74% / 85.18%** | 78.38% / 18.55% | 62.90% / 8.66% |
 | **ResNet-34** | 8.17M (−62.5%) | 14.13 | 86.7 ms | 97.48% / 87.20% | **95.75% / 84.14%** | 81.43% / 20.37% | **69.92% / 13.51%** |
 | **ResNet-18** | 2.78M (−76.2%) | 7.52 | 59.7 ms | 96.74% / 85.61% | 95.19% / 82.35% | **82.36% / 23.14%** | 67.00% / 15.71% |
-| **MobileNetV3-Large** | **0.79M (−85.5%)** | **2.22** | **35.4 ms (28.3 FPS)** | **98.08% / 90.79%** | **95.28% / 82.89%** | 81.07% / **26.58%** | 62.53% / 12.15% |
+| **MobileNetV3-Large** | **0.79M (−85.5%)** | **2.22** | **35.4 ms (28.3 FPS)** | **98.08% / 90.79%** | **95.28% / 82.89%** | 81.07% / **26.58%** | 58.79% / 7.72% |
 
-- **Low-Altitude A2G Offloading (10 Mbps, $\rho_{\mathrm{rev}}=0.25$):** Online Lyapunov control achieves **0.0%** review-budget violation (vs. +25.9%–+50.8% static thresholding), **71.5%–96.4%** uplink payload savings, and **67.5–137.6 ms** mean end-to-end latency.
+- **Low-Altitude A2G Offloading (10 Mbps, $\rho_{\mathrm{rev}}=0.25$):** Online Lyapunov control achieves **0.0%** review-budget violation (vs. +25.9%–+50.8% static thresholding), **71.5%–92.6%** uplink payload savings, and **67.5–137.6 ms** mean end-to-end latency.
 - **Human-in-the-Loop Escalation:** Adding conflict-energy routing boosts system anomaly recall across all four benchmarks by **+1.46 to +15.68 pp** ($p_{\mathrm{hum}}=0.95$) and intercepts up to **77.9%** of edge errors and **92.3%** of edge false alarms at a 20% human-review budget.
 
 ---
